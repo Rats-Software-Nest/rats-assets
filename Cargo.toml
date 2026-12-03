@@ -1,0 +1,8 @@
+[package]
+name = "rats-assets"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+description = "Recursos incorporáveis da identidade visual rats"
+repository = "https://github.com/Rats-Software-Nest/rats-assets"
+publish = false
